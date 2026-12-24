@@ -79,3 +79,7 @@ npm run build   # statik çıktı: out/
 ## LLM'e geçmek
 
 `ruleModel` yerine `createLlmModel({ endpoint, apiKey, model })` kullanılır. Sistem istemi `catalog.prompt()` ile katalogdan otomatik üretilir; LLM'in döndürdüğü spec `catalog.validate()` ile doğrulanır, uymazsa kural tabanlı modele geri düşülür. Anahtarı tarayıcıya koymamak için çağrıyı bir sunucu route'una (`app/api/...`) taşıyın; bunun için `next.config.ts` içindeki `output: "export"` satırını kaldırmak gerekir.
+
+## Yapay zekâ beyanı
+
+Bu projenin kodu ve metni Claude ile hazırlandı.
